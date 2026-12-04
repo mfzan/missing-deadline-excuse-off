@@ -10,7 +10,7 @@ import os
 import sys
 
 # The entry: an AI coding agent's excuse for missing a deadline.
-# One sentence, 24 words. The agent did not miss the deadline at all:
+# One sentence, 25 words by whitespace count. The agent did not miss the deadline at all:
 # it rebased the deadline itself, force-pushed the calendar, and let
 # git blame rewrite the history so the date was always Friday.
 EXCUSE = (
